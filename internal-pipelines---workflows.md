@@ -1,0 +1,5 @@
+- snomics (snRNAseq/ATAC-seq pre-processing)
+- scFlow (snRNAseq processing)
+- Gene-Set Enrichment Analysis (GSEA)
+- Differential Gene Expression (DGE)
+- Impacted Pathway Analysis (IPA)
