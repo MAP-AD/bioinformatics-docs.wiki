@@ -1,7 +1,25 @@
-- [Alzforum](https://www.alzforum.org/)
+
+resources
+
+Dementia
+- [Alzforum](https://www.alzforum.org)
+
+Single Cell Analysis
+- [SC Best Practices](https://www.sc-best-practices.org/preamble.html)
+- [Orchestrating Single-Cell Analysis with Bioconductor](https://bioconductor.org/books/release/OSCA/)
+
+Statistics
+- [StatQuest](https://statquest.org/video-index/)
+
+Programming
+
+Computational
+
+References:
 - [Neurogenomics Lab Wiki](https://github.com/neurogenomics/labwiki/wiki)
 
-- Github Copilot:
+
+Github Copilot:
 1. Navigate to https://education.github.com/benefits
 2. Select 'get student/teacher benefits'
 3. If not already signed in to GitHub then sign in via prompt
