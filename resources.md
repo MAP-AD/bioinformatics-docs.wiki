@@ -1,5 +1,5 @@
 - [https://www.alzforum.org/](alzforum)
-- [https://github.com/neurogenomics/labwiki/wiki](Neurogenomics Lab Wiki)
+- [https://github.com/neurogenomics/labwiki/wiki](Neurogenomics\ Lab\ Wiki)
 - Github Copilot:
 1. Navigate to https://education.github.com/benefits
 2. Select 'get student/teacher benefits'
