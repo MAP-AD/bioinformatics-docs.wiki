@@ -14,6 +14,7 @@ Statistics
 Programming
 
 Computational
+- [ICL RCS User Guide](https://icl-rcs-user-guide.readthedocs.io/en/latest/)
 
 References:
 - [Neurogenomics Lab Wiki](https://github.com/neurogenomics/labwiki/wiki)
