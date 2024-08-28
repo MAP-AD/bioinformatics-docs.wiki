@@ -12,6 +12,7 @@ Statistics
 - [StatQuest](https://statquest.org/video-index/)
 
 Programming
+[https://r4ds.hadley.nz/](R for Data Science)
 
 Computational
 - [ICL RCS User Guide](https://icl-rcs-user-guide.readthedocs.io/en/latest/)
