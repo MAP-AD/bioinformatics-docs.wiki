@@ -12,9 +12,10 @@ Statistics
 - [StatQuest](https://statquest.org/video-index/)
 
 Programming
-[https://r4ds.hadley.nz/](R for Data Science)
+- [https://r4ds.hadley.nz/](R for Data Science)
 
 Computational
+- [The Missing Semester of Your CS Education](https://missing.csail.mit.edu/)
 - [ICL RCS User Guide](https://icl-rcs-user-guide.readthedocs.io/en/latest/)
 
 References:
