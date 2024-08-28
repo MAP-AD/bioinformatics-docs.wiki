@@ -8,5 +8,3 @@
 - [CellType Composition Analysis](celltype-composition-analysis)
 - [DGE](DGE)
 - [GSEA](GSEA)
-
-[Quality Control](#filtering-matrices)
