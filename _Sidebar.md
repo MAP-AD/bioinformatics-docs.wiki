@@ -7,4 +7,4 @@
 - [GSEA](GSEA)
 - [integration](integration)
 - [IPA](IPA)
-- [quality control](quality-control)
+- [quality control](Quality-Control)
