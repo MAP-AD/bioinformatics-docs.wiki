@@ -2,7 +2,7 @@
 - [resources](resources)
 - [snomics](snomics)
 - [scFlow](scFlow)
-- [CellType-Composition-Analysis](celltype-composition-analysis)
+- [CellType Composition Analysis](celltype-composition-analysis)
 - [DGE](DGE)
 - [GSEA](GSEA)
 - [integration](integration)
