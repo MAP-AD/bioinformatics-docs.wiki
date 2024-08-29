@@ -10,3 +10,16 @@ UMAP (Uniform Manifold Approximation and Projection for Dimension Reduction)
 
 t-SNE (t-distributed Stochastic Neighbor Embedding)
 - [How to Use t-SNE Effectively](https://distill.pub/2016/misread-tsne/)
+
+
+---
+
+overview
+
+key parameters
+
+resources
+
+references
+
+manual steps
