@@ -19,10 +19,8 @@ scFlow
 └── scflow.pbs.template
 ```
 
-files:
+key parameters / notes:
 
 resources:
-
-notes:
 
 papers:
