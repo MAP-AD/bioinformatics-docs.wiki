@@ -19,3 +19,11 @@ references
 manual steps
 
 ## Doublet and Multiplet Removal
+
+overview
+
+resources
+
+references
+
+manual steps
