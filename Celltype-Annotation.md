@@ -1,3 +1,11 @@
+overview
+
+key parameters
+
+resources
 - [EWCE - Expression Weighted Celltype Enrichment](https://github.com/NathanSkene/EWCE)
 
-relabelling clusters
+references
+
+manual steps
+- relabelling clusters
