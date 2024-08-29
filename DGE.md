@@ -1,6 +1,3 @@
-source code `/rds/general/project/ukdrmultiomicsproject/live/MAP_analysis/reference/DGE`
-
-
 reference files directory:
 
 - `/rds/general/project/ukdrmultiomicsproject/live/MAP_analysis/reference/DGE`
