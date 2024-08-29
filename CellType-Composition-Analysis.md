@@ -1,4 +1,9 @@
-files:
+file: `/rds/general/project/ukdrmultiomicsproject/live/MAP_analysis/reference/Dirichlet`
+
+```
+Dirichlet
+└── dirichlet_categorical.r
+```
 
 resources:
 - [Stuck between Zero and One: Modelling Non-Count Proportions with Beta and Dirichlet Regression](https://methodsblog.com/2019/08/06/beta-dirichlet-regression_en/)
