@@ -4,7 +4,7 @@
     - [Errors and Solutions](errors-and-solutions)
 - Pipelines
     - [snomics](snomics)
-    - [nf-core-scFlow](nf-core-scFlow)
+    - [scFlow](scFlow)
         - [Quality Control](quality-control)
         - [Integration](Integration)
         - [Dimensionality Reduction](dimensionality-reduction)
