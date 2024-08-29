@@ -16,6 +16,7 @@ Dirichlet
 key parameters / notes:
 
 resources:
+- [DirichletReg - CRAN](https://cran.r-project.org/web/packages/DirichletReg/index.html)
 - [Stuck between Zero and One: Modelling Non-Count Proportions with Beta and Dirichlet Regression](https://methodsblog.com/2019/08/06/beta-dirichlet-regression_en/)
 - [An introduction to the Beta Distribution](https://www.youtube.com/watch?v=v1uUgTcInQk)
 - [Continuous Distributions: Beta and Dirichlet Distributions](https://www.youtube.com/watch?v=CEVELIz4WXM)
