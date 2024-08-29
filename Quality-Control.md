@@ -2,6 +2,8 @@
 
 overview
 
+key parameters
+
 resources
 
 references
@@ -12,15 +14,20 @@ manual steps
 
 overview
 
+key parameters
+
 resources
 
 references
 
 manual steps
 
+
 ## Doublet and Multiplet Removal
 
 overview
+
+key parameters
 
 resources
 
