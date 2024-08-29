@@ -1,4 +1,11 @@
-- ...
+overview
 
 key parameters
-choosing a reference
+
+resources
+
+references
+
+manual steps
+- optimising K
+- choosing a reference
