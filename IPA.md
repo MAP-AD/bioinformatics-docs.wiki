@@ -1,15 +1,21 @@
-files:
+reference files directory:
 
-resources:
+- `/rds/general/project/ukdrmultiomicsproject/live/MAP_analysis/reference/IPA`
 
-notes:
+source code directory:
 
-papers:
+- ``
 
-files `/rds/general/project/ukdrmultiomicsproject/live/MAP_analysis/reference/IPA`
+quick start:
 
 ```
 IPA
 ├── ipa.r
 └── orchestrate_ipa.r
 ```
+
+key parameters / notes:
+
+resources:
+
+papers:
