@@ -10,7 +10,7 @@
     - [Clustering](Clustering)
     - [Celltype Annotation](celltype-annotation)
 ### HPC Workflows
+- [DGE](DGE)
 - [IPA](IPA)
 - [CellType Composition Analysis](celltype-composition-analysis)
-- [DGE](DGE)
 - [GSEA](GSEA)
