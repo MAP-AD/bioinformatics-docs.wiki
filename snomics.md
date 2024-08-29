@@ -1,14 +1,13 @@
-files:
+reference files directory:
 
-resources:
+- `/rds/general/project/ukdrmultiomicsproject/live/MAP_analysis/reference/snomics`
 
-notes:
+source code directory:
 
-papers:
+- `/rds/general/project/ukdrmultiomicsproject/live/MAP_pipelines/multiome/nf-core-snomics`
 
-source code in `/rds/general/project/ukdrmultiomicsproject/live/MAP_pipelines/multiome/nf-core-snomics`
 
-files in `/rds/general/project/ukdrmultiomicsproject/live/MAP_analysis/reference/snomics`
+quick start:
 
 ```
 snomics/
@@ -20,3 +19,11 @@ snomics/
 │   └── snomics_samplesheet.csv
 └── snomics.pbs.template
 ```
+
+key parameters / notes:
+
+resources:
+
+papers:
+
+
