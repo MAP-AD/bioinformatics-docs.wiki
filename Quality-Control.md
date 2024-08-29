@@ -5,6 +5,7 @@ overview
 key parameters
 
 resources
+- [Droplet Processing](https://bioconductor.org/books/3.14/OSCA.advanced/droplet-processing.html)
 
 references
 - [EmptyDrops: distinguishing cells from empty droplets in droplet-based single-cell RNA sequencing data](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1662-y)
