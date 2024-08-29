@@ -12,7 +12,7 @@ Statistics
 - [StatQuest](https://statquest.org/video-index/)
 
 Programming
-- [https://r4ds.hadley.nz/](R for Data Science)
+- [R for Data Science](https://r4ds.hadley.nz/)
 
 Computational
 - [The Missing Semester of Your CS Education](https://missing.csail.mit.edu/)
