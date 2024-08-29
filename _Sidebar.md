@@ -1,5 +1,6 @@
 ### Learning
 - [Resources](Resources)
+- [Errors and Solutions](errors-and-solutions)
 ### Pipelines
 - [snomics](snomics)
 - [scFlow](scFlow)
