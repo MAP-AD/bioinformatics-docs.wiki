@@ -8,14 +8,6 @@ source code directory:
 
 quick start:
 
-files:
-
-resources:
-
-notes:
-
-papers:
-
 ```
 scFlow
 ├── conf
@@ -26,3 +18,11 @@ scFlow
 ├── samplesheet.tsv
 └── scflow.pbs.template
 ```
+
+files:
+
+resources:
+
+notes:
+
+papers:
