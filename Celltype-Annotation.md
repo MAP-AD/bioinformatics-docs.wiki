@@ -1,1 +1,1 @@
-- [EWCE](https://github.com/NathanSkene/EWCE)
+- [EWCE - Expression Weighted Celltype Enrichment](https://github.com/NathanSkene/EWCE)
