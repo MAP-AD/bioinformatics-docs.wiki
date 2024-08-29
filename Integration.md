@@ -4,6 +4,7 @@ key parameters
 
 resources
 - [Joint definition of cell types from multiple scRNA-seq datasets](https://welch-lab.github.io/liger/articles/Integrating_multi_scRNA_data.html)
+- [Non-Negative Matrix Factorization](https://www.geeksforgeeks.org/non-negative-matrix-factorization/)
 
 references
 - [Jointly defining cell types from multiple single-cell datasets using LIGER](https://www.nature.com/articles/s41596-020-0391-8)
