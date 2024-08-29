@@ -13,5 +13,5 @@
 - HPC Workflows
     - [DGE](DGE)
     - [IPA](IPA)
-    - [CellType Composition Analysis](celltype-composition-analysis)
     - [GSEA](GSEA)
+    - [CellType Composition Analysis](celltype-composition-analysis)
