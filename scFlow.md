@@ -1,3 +1,13 @@
+reference files directory:
+
+- `/rds/general/project/ukdrmultiomicsproject/live/MAP_analysis/reference/scFlow`
+
+source code directory:
+
+- `/rds/general/project/ukdrmultiomicsproject/live/MAP_pipelines/snRNAseq/nf-core-scflow`
+
+quick start:
+
 files:
 
 resources:
@@ -5,9 +15,6 @@ resources:
 notes:
 
 papers:
-
-source code in `/rds/general/project/ukdrmultiomicsproject/live/MAP_pipelines/snRNAseq/nf-core-scflow`
-files in `/rds/general/project/ukdrmultiomicsproject/live/MAP_analysis/reference/scFlow`
 
 ```
 scFlow
